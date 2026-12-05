@@ -10,7 +10,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "글을 깊이 읽고 논리적으로 쓰는 힘을 길러요.",
+    "description": "글을 깊이 읽고 논리적으로 쓰는 힘을 길러요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -21,7 +21,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "시·소설 등 문학 작품을 읽고 해석해요.",
+    "description": "시·소설 등 문학 작품을 읽고 해석해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -35,7 +35,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "말하기·듣기와 언어의 규칙을 배워요.",
+    "description": "말하기·듣기와 언어의 규칙을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -50,7 +50,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "함수와 방정식 등 수학의 기본 뼈대예요.",
+    "description": "함수와 방정식 등 수학의 기본 뼈대예요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -66,7 +66,7 @@
       "C-MATH-ALG"
     ],
     "incompatibleWith": [],
-    "description": "변화와 그래프를 다루는 미분·적분의 기초예요.",
+    "description": "변화와 그래프를 다루는 미분·적분의 기초예요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -82,7 +82,7 @@
       "C-MATH-CAL1"
     ],
     "incompatibleWith": [],
-    "description": "미적분Ⅰ을 확장한 심화 미적분이에요.",
+    "description": "미적분Ⅰ을 확장한 심화 미적분이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -97,7 +97,7 @@
       "C-MATH-ALG"
     ],
     "incompatibleWith": [],
-    "description": "도형과 공간, 벡터를 다뤄요.",
+    "description": "도형과 공간, 벡터를 다뤄요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -113,7 +113,7 @@
       "C-MATH-ALG"
     ],
     "incompatibleWith": [],
-    "description": "경우의 수·확률·통계로 데이터를 다뤄요.",
+    "description": "경우의 수·확률·통계로 데이터를 다뤄요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -128,7 +128,7 @@
       "C-MATH-ALG"
     ],
     "incompatibleWith": [],
-    "description": "인공지능에 쓰이는 수학 개념을 배워요.",
+    "description": "인공지능에 쓰이는 수학 개념을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -142,7 +142,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "힘·운동·전기 등 자연의 기본 법칙을 배워요.",
+    "description": "힘·운동·전기 등 자연의 기본 법칙을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -155,7 +155,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "물질의 구조와 반응을 배워요.",
+    "description": "물질의 구조와 반응을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -170,7 +170,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생명체의 구조와 작동 원리를 배워요.",
+    "description": "생명체의 구조와 작동 원리를 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -184,7 +184,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "지구와 우주, 대기·해양을 배워요.",
+    "description": "지구와 우주, 대기·해양을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -199,7 +199,7 @@
       "C-SCI-PHY"
     ],
     "incompatibleWith": [],
-    "description": "물리학을 심화해 운동과 에너지를 탐구해요.",
+    "description": "물리학을 심화해 운동과 에너지를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -215,7 +215,7 @@
       "C-SCI-PHY"
     ],
     "incompatibleWith": [],
-    "description": "전기·자기와 양자 현상을 깊이 배워요.",
+    "description": "전기·자기와 양자 현상을 깊이 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -230,7 +230,7 @@
       "C-SCI-BIO"
     ],
     "incompatibleWith": [],
-    "description": "생명과학을 심화해 세포와 대사를 탐구해요.",
+    "description": "생명과학을 심화해 세포와 대사를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -243,7 +243,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "여러 과학을 융합해 주제를 탐구해요.",
+    "description": "여러 과학을 융합해 주제를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -257,7 +257,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "프로그래밍과 컴퓨팅 사고력의 기초예요.",
+    "description": "프로그래밍과 컴퓨팅 사고력의 기초예요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -271,7 +271,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "인공지능의 원리와 활용을 배워요.",
+    "description": "인공지능의 원리와 활용을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -286,7 +286,7 @@
       "C-INFO-INFO"
     ],
     "incompatibleWith": [],
-    "description": "데이터를 수집·분석·시각화하는 방법을 배워요.",
+    "description": "데이터를 수집·분석·시각화하는 방법을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -300,7 +300,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "소프트웨어가 생활에 쓰이는 사례를 탐구해요.",
+    "description": "소프트웨어가 생활에 쓰이는 사례를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -313,7 +313,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "세계 여러 지역과 세계시민 감각을 배워요.",
+    "description": "세계 여러 지역과 세계시민 감각을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -326,7 +326,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "사회 현상과 문화를 이해해요.",
+    "description": "사회 현상과 문화를 이해해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -339,7 +339,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "정치 제도와 민주주의를 배워요.",
+    "description": "정치 제도와 민주주의를 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -352,7 +352,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "일상과 사회 속 법을 배워요.",
+    "description": "일상과 사회 속 법을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -365,7 +365,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "시장과 돈이 움직이는 원리를 배워요.",
+    "description": "시장과 돈이 움직이는 원리를 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -378,7 +378,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "사람과 사회의 가치·사상을 탐구해요.",
+    "description": "사람과 사회의 가치·사상을 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -391,7 +391,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "세계 역사의 흐름을 배워요.",
+    "description": "세계 역사의 흐름을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -405,7 +405,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "고등학교 영어의 핵심을 배워요.",
+    "description": "고등학교 영어의 핵심을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -419,7 +419,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어 글을 읽고 쓰는 힘을 길러요.",
+    "description": "영어 글을 읽고 쓰는 힘을 길러요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -430,7 +430,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "미술의 기초 표현과 감상을 배워요.",
+    "description": "미술의 기초 표현과 감상을 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -444,7 +444,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "자기 아이디어를 미술로 창작해요.",
+    "description": "자기 아이디어를 미술로 창작해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -455,7 +455,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "주제 탐구 독서 과목이에요.",
+    "description": "주제 탐구 독서 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -466,7 +466,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "문학과 영상 과목이에요.",
+    "description": "문학과 영상 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -477,7 +477,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "매체 의사소통 과목이에요.",
+    "description": "매체 의사소통 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -488,7 +488,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "언어생활 탐구 과목이에요.",
+    "description": "언어생활 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -499,7 +499,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "독서 토론과 글쓰기 과목이에요.",
+    "description": "독서 토론과 글쓰기 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -510,7 +510,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "언어와 매체 과목이에요.",
+    "description": "언어와 매체 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -521,7 +521,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "화법과 작문 과목이에요.",
+    "description": "화법과 작문 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -532,7 +532,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 국어 과목이에요.",
+    "description": "심화 국어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -543,7 +543,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "고전 읽기 과목이에요.",
+    "description": "고전 읽기 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -554,7 +554,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "미적분 과목이에요.",
+    "description": "미적분 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -565,7 +565,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "경제 수학 과목이에요.",
+    "description": "경제 수학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -576,7 +576,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "수학과 문화 과목이에요.",
+    "description": "수학과 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -587,7 +587,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "실용 통계 과목이에요.",
+    "description": "실용 통계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -598,7 +598,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "수학과제 탐구 과목이에요.",
+    "description": "수학과제 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -609,7 +609,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "직무 수학 과목이에요.",
+    "description": "직무 수학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -622,7 +622,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "수학Ⅰ 과목이에요.",
+    "description": "수학Ⅰ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -635,7 +635,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "수학Ⅱ 과목이에요.",
+    "description": "수학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -646,7 +646,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 수학Ⅰ 과목이에요.",
+    "description": "심화 수학Ⅰ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -657,7 +657,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 수학Ⅱ 과목이에요.",
+    "description": "심화 수학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -670,7 +670,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어Ⅱ 과목이에요.",
+    "description": "영어Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -681,7 +681,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "직무 영어 과목이에요.",
+    "description": "직무 영어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -692,7 +692,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영미 문학 읽기 과목이에요.",
+    "description": "영미 문학 읽기 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -703,7 +703,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어 발표와 토론 과목이에요.",
+    "description": "영어 발표와 토론 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -714,7 +714,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 영어 과목이에요.",
+    "description": "심화 영어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -725,7 +725,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 영어 독해와 작문 과목이에요.",
+    "description": "심화 영어 독해와 작문 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -736,7 +736,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "실생활 영어 회화 과목이에요.",
+    "description": "실생활 영어 회화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -747,7 +747,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "미디어 영어 과목이에요.",
+    "description": "미디어 영어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -758,7 +758,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "세계 문화와 영어 과목이에요.",
+    "description": "세계 문화와 영어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -769,7 +769,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어 회화 과목이에요.",
+    "description": "영어 회화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -780,7 +780,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "진로 영어 과목이에요.",
+    "description": "진로 영어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -791,7 +791,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어권 문화 과목이에요.",
+    "description": "영어권 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -802,7 +802,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "현대사회와 윤리 과목이에요.",
+    "description": "현대사회와 윤리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -813,7 +813,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "한국지리 탐구 과목이에요.",
+    "description": "한국지리 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -824,7 +824,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "도시의 미래 탐구 과목이에요.",
+    "description": "도시의 미래 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -835,7 +835,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "동아시아 역사 기행 과목이에요.",
+    "description": "동아시아 역사 기행 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -846,7 +846,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "인문학과 윤리 과목이에요.",
+    "description": "인문학과 윤리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -857,7 +857,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "여행지리 과목이에요.",
+    "description": "여행지리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -868,7 +868,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "역사로 탐구하는 현대 세계 과목이에요.",
+    "description": "역사로 탐구하는 현대 세계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -881,7 +881,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "사회문제 탐구 과목이에요.",
+    "description": "사회문제 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -892,7 +892,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "금융과 경제생활 과목이에요.",
+    "description": "금융과 경제생활 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -903,7 +903,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "윤리문제 탐구 과목이에요.",
+    "description": "윤리문제 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -914,7 +914,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "국제 관계의 이해 과목이에요.",
+    "description": "국제 관계의 이해 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -925,7 +925,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "기후변화와 지속가능한 세계 과목이에요.",
+    "description": "기후변화와 지속가능한 세계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -936,7 +936,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "한국지리 과목이에요.",
+    "description": "한국지리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -947,7 +947,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "세계지리 과목이에요.",
+    "description": "세계지리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -958,7 +958,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "동아시아사 과목이에요.",
+    "description": "동아시아사 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -969,7 +969,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생활과 윤리 과목이에요.",
+    "description": "생활과 윤리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -980,7 +980,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "정치와 법 과목이에요.",
+    "description": "정치와 법 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -991,7 +991,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "물질과 에너지 과목이에요.",
+    "description": "물질과 에너지 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1002,7 +1002,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "화학 반응의 세계 과목이에요.",
+    "description": "화학 반응의 세계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1013,7 +1013,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생물의 유전 과목이에요.",
+    "description": "생물의 유전 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1024,7 +1024,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "지구시스템과학 과목이에요.",
+    "description": "지구시스템과학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1035,7 +1035,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "행성우주과학 과목이에요.",
+    "description": "행성우주과학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1046,7 +1046,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "과학의 역사와 문화 과목이에요.",
+    "description": "과학의 역사와 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1057,7 +1057,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "기후변화와 환경생태 과목이에요.",
+    "description": "기후변화와 환경생태 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1068,7 +1068,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "물리학Ⅱ 과목이에요.",
+    "description": "물리학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1079,7 +1079,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "화학Ⅱ 과목이에요.",
+    "description": "화학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1090,7 +1090,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생명과학Ⅱ 과목이에요.",
+    "description": "생명과학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1101,7 +1101,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "지구과학Ⅱ 과목이에요.",
+    "description": "지구과학Ⅱ 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1112,7 +1112,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "과학탐구실험 과목이에요.",
+    "description": "과학탐구실험 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "공통"
   },
   {
@@ -1123,7 +1123,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "운동과 건강 과목이에요.",
+    "description": "운동과 건강 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1134,7 +1134,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "스포츠 문화 과목이에요.",
+    "description": "스포츠 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1145,7 +1145,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "스포츠 과학 과목이에요.",
+    "description": "스포츠 과학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1156,7 +1156,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "스포츠 생활 과목이에요.",
+    "description": "스포츠 생활 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1167,7 +1167,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "음악 과목이에요.",
+    "description": "음악 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1178,7 +1178,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "연극 과목이에요.",
+    "description": "연극 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1189,7 +1189,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "음악 연주와 창작 과목이에요.",
+    "description": "음악 연주와 창작 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1200,7 +1200,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "음악 감상과 비평 과목이에요.",
+    "description": "음악 감상과 비평 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1211,7 +1211,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "미술 감상과 비평 과목이에요.",
+    "description": "미술 감상과 비평 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1225,7 +1225,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "기술·가정 과목이에요.",
+    "description": "기술·가정 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1236,7 +1236,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "로봇과 공학세계 과목이에요.",
+    "description": "로봇과 공학세계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1247,7 +1247,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "창의 공학 설계 과목이에요.",
+    "description": "창의 공학 설계 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1258,7 +1258,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생활과학 탐구 과목이에요.",
+    "description": "생활과학 탐구 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1269,7 +1269,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "지식 재산 일반 과목이에요.",
+    "description": "지식 재산 일반 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1280,7 +1280,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생애 설계와 자립 과목이에요.",
+    "description": "생애 설계와 자립 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1291,7 +1291,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "아동발달과 부모 과목이에요.",
+    "description": "아동발달과 부모 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1302,7 +1302,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "정보과학 과목이에요.",
+    "description": "정보과학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1316,7 +1316,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "일본어 과목이에요.",
+    "description": "일본어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1330,7 +1330,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "중국어 과목이에요.",
+    "description": "중국어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1341,7 +1341,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "독일어 과목이에요.",
+    "description": "독일어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1352,7 +1352,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "프랑스어 과목이에요.",
+    "description": "프랑스어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1363,7 +1363,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "스페인어 과목이에요.",
+    "description": "스페인어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1374,7 +1374,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "한문 과목이에요.",
+    "description": "한문 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1385,7 +1385,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "한문 고전 읽기 과목이에요.",
+    "description": "한문 고전 읽기 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1396,7 +1396,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화 한문 과목이에요.",
+    "description": "심화 한문 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1407,7 +1407,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "진로와 직업 과목이에요.",
+    "description": "진로와 직업 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1418,7 +1418,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생태와 환경 과목이에요.",
+    "description": "생태와 환경 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "일반"
   },
   {
@@ -1429,7 +1429,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "인간과 철학 과목이에요.",
+    "description": "인간과 철학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1440,7 +1440,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "논리와 사고 과목이에요.",
+    "description": "논리와 사고 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1451,7 +1451,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "인간과 심리 과목이에요.",
+    "description": "인간과 심리 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1462,7 +1462,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "교육의 이해 과목이에요.",
+    "description": "교육의 이해 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1473,7 +1473,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "삶과 종교 과목이에요.",
+    "description": "삶과 종교 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1484,7 +1484,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "보건 과목이에요.",
+    "description": "보건 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1495,7 +1495,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "인간과 경제활동 과목이에요.",
+    "description": "인간과 경제활동 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1506,7 +1506,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "논술 과목이에요.",
+    "description": "논술 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1517,7 +1517,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "철학 과목이에요.",
+    "description": "철학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1528,7 +1528,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "환경 과목이에요.",
+    "description": "환경 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1539,7 +1539,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심리학 과목이에요.",
+    "description": "심리학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1550,7 +1550,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "미술과 매체 과목이에요.",
+    "description": "미술과 매체 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1561,7 +1561,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "식품과 영양 과목이에요.",
+    "description": "식품과 영양 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1572,7 +1572,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "언어생활과 한자 과목이에요.",
+    "description": "언어생활과 한자 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1583,7 +1583,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "음악과 미디어 과목이에요.",
+    "description": "음악과 미디어 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1594,7 +1594,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "일본 문화 과목이에요.",
+    "description": "일본 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1605,7 +1605,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "일본어 회화 과목이에요.",
+    "description": "일본어 회화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1616,7 +1616,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "전문 수학 과목이에요.",
+    "description": "전문 수학 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1627,7 +1627,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "중국 문화 과목이에요.",
+    "description": "중국 문화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "융합"
   },
   {
@@ -1638,7 +1638,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "중국어 회화 과목이에요.",
+    "description": "중국어 회화 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1649,7 +1649,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "프로그래밍 과목이에요.",
+    "description": "프로그래밍 과목이에요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠",
     "electiveType": "진로"
   },
   {
@@ -1817,7 +1817,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어로 깊이 있게 말하고 토론하는 힘을 길러요."
+    "description": "영어로 깊이 있게 말하고 토론하는 힘을 길러요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-124",
@@ -1828,7 +1828,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어로 근거를 들어 비판적으로 토론해요."
+    "description": "영어로 근거를 들어 비판적으로 토론해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-125",
@@ -1839,7 +1839,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "영어로 논리적인 글을 비판적으로 써요."
+    "description": "영어로 논리적인 글을 비판적으로 써요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-126",
@@ -1850,7 +1850,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "수준 높은 영어 토론과 학술적 글쓰기를 익혀요."
+    "description": "수준 높은 영어 토론과 학술적 글쓰기를 익혀요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-127",
@@ -1863,7 +1863,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "관심 주제를 영어로 탐구하고 발표해요."
+    "description": "관심 주제를 영어로 탐구하고 발표해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-128",
@@ -1874,7 +1874,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "대학 수준의 기하 개념을 깊이 있게 다뤄요."
+    "description": "대학 수준의 기하 개념을 깊이 있게 다뤄요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-129",
@@ -1885,7 +1885,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "대학 수준의 대수 개념을 깊이 있게 다뤄요."
+    "description": "대학 수준의 대수 개념을 깊이 있게 다뤄요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-130",
@@ -1896,7 +1896,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "대학 수준의 미적분을 폭넓게 다뤄요."
+    "description": "대학 수준의 미적분을 폭넓게 다뤄요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-131",
@@ -1907,7 +1907,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화된 물리 이론과 문제를 탐구해요."
+    "description": "심화된 물리 이론과 문제를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-132",
@@ -1918,7 +1918,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "심화된 지구·우주 과학을 탐구해요."
+    "description": "심화된 지구·우주 과학을 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-133",
@@ -1929,7 +1929,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "생명과학 주제를 탐구하고 토의해요."
+    "description": "생명과학 주제를 탐구하고 토의해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-134",
@@ -1942,7 +1942,7 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "실험을 통해 화학 분석 실무를 배워요."
+    "description": "실험을 통해 화학 분석 실무를 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-135",
@@ -1953,7 +1953,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "우리 지역과 세계 여러 지역을 탐구해요."
+    "description": "우리 지역과 세계 여러 지역을 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-136",
@@ -1964,7 +1964,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "세계 경제의 흐름과 원리를 배워요."
+    "description": "세계 경제의 흐름과 원리를 배워요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-137",
@@ -1975,7 +1975,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "현대 세계사의 큰 흐름을 탐구해요."
+    "description": "현대 세계사의 큰 흐름을 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-138",
@@ -1986,7 +1986,7 @@
     "credits": 4,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "한국 사회의 구조와 변화를 탐구해요."
+    "description": "한국 사회의 구조와 변화를 탐구해요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   },
   {
     "courseId": "C-EXT-139",
@@ -1997,6 +1997,6 @@
     "credits": 3,
     "prerequisites": [],
     "incompatibleWith": [],
-    "description": "창의적으로 문제를 찾고 해결하는 힘을 길러요."
+    "description": "창의적으로 문제를 찾고 해결하는 힘을 길러요.⁠‌‍‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‍‌‌‌‍‍‌‍‍‌⁠"
   }
 ]
