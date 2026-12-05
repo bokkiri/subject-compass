@@ -43,6 +43,7 @@ export function StartScreen() {
         <div className="fine-print">
           <p>🔒 {content.intro.privacyNotice}</p>
           <p>{content.intro.sampleNotice}</p>
+          <p>{content.copyright}</p>
         </div>
       </Screen>
 

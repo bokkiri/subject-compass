@@ -229,6 +229,10 @@ export function ResultScreen() {
             처음부터 다시
           </button>
         )}
+
+        <div className="fine-print">
+          <p>{content.copyright}</p>
+        </div>
       </main>
 
       <Footer
