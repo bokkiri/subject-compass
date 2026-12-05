@@ -71,16 +71,16 @@ export function ResultScreen() {
     setSaving(true);
     const filename = `${schoolName}_졸업장_${today}.png`;
 
-    // claude.ai 런타임 다운로드 기능(비공개 아티팩트에서만 사용 가능)
-    const claudeDl = (
+    // claude.ai 아티팩트 다운로드 기능(아티팩트에 downloads 선언 필요). 아티팩트 밖에선 claude가 없어 null.
+    const claudeDl = await (
       window as Window & {
         claude?: {
-          downloads?: {
-            save: (r: { filename: string; data: Blob }) => Promise<{ status: string }>;
-          };
+          use?: (name: string) => Promise<{
+            save: (r: { filename: string; data: Blob }) => Promise<unknown>;
+          } | null>;
         };
       }
-    ).claude?.downloads;
+    ).claude?.use?.('downloads').catch(() => null);
 
     try {
       // 졸업장을 Canvas로 직접 그려 PNG Blob 생성 (SVG/foreignObject 미사용)
